@@ -24,7 +24,7 @@ write.csv(res,"DEG_all.csv")
 write.csv(deg,"DEG.csv")
 
 
-
+## For SPL7&16 and ZM7698 RNA-seq data
 library("DESeq2")
 
 #input gene expression data： raw count matrix
